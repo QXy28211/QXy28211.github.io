@@ -1,488 +1,84 @@
-<!DOCTYPE html>
-<html lang="zh-cn" dir="ltr">
-    <head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="呵呵，想不到写什么了，先写点Markdown格式得了">
-<title>Markdown学习笔记</title>
-
-<link rel='canonical' href='https://QXy28211.github.io/p/markdown-notes/'>
-
-<link rel="stylesheet" href="/scss/style.min.663803bebe609202d5b39d848f2d7c2dc8b598a2d879efa079fa88893d29c49c.css"><meta property='og:title' content="Markdown学习笔记">
-<meta property='og:description' content="呵呵，想不到写什么了，先写点Markdown格式得了">
-<meta property='og:url' content='https://QXy28211.github.io/p/markdown-notes/'>
-<meta property='og:site_name' content='It&#39;s MyBlog!!!!!'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2025-01-31T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-02-04T18:16:00&#43;00:00'/><meta property='og:image' content='https://QXy28211.github.io/post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png' />
-<meta name="twitter:title" content="Markdown学习笔记">
-<meta name="twitter:description" content="呵呵，想不到写什么了，先写点Markdown格式得了"><meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content='https://QXy28211.github.io/post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png' />
-    <link rel="shortcut icon" href="/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="manifest" href="/site.webmanifest">
-    </head>
-    <body class="
-    article-page
-    ">
-    <script>
-        (function() {
-            const colorSchemeKey = 'StackColorScheme';
-            if(!localStorage.getItem(colorSchemeKey)){
-                localStorage.setItem(colorSchemeKey, "auto");
-            }
-        })();
-    </script><script>
-    (function() {
-        const colorSchemeKey = 'StackColorScheme';
-        const colorSchemeItem = localStorage.getItem(colorSchemeKey);
-        const supportDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches === true;
-
-        if (colorSchemeItem == 'dark' || colorSchemeItem === 'auto' && supportDarkMode) {
-            
-
-            document.documentElement.dataset.scheme = 'dark';
-        } else {
-            document.documentElement.dataset.scheme = 'light';
-        }
-    })();
-</script>
-<div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky ">
-    <button class="hamburger hamburger--spin" type="button" id="toggle-menu" aria-label="切换菜单">
-        <span class="hamburger-box">
-            <span class="hamburger-inner"></span>
-        </span>
-    </button>
-
-    <header>
-        
-            
-            <figure class="site-avatar">
-                <a href="/">
-                
-                    
-                    
-                    
-                        
-                        <img src="/img/avatar_hu_205779d2586a09c1.png" width="300"
-                            height="300" class="site-logo" loading="lazy" alt="Avatar">
-                    
-                
-                </a>
-                
-                    <span class="emoji">😎</span>
-                
-            </figure>
-            
-        
-        
-        <div class="site-meta">
-            <h1 class="site-name"><a href="/">It&#39;s MyBlog!!!!!</a></h1>
-            <h2 class="site-description">就当我的学习日志了</h2>
-        </div>
-    </header><ol class="menu-social">
-            
-                <li>
-                    <a 
-                        href='https://space.bilibili.com/259551934?spm_id_from=333.1007.0.0'
-                        target="_blank"
-                        title="BiliBili"
-                        rel="me"
-                    >
-                        
-                        
-                            <?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg t="1738248186629" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="4200" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200"><path d="M998.4 352.256c-3.072-136.192-121.856-162.304-121.856-162.304s-92.672-0.512-212.992-1.536l87.552-84.48s13.824-17.408-9.728-36.864c-23.552-19.456-25.088-10.752-33.28-5.632-7.168 5.12-112.128 108.032-130.56 126.464-47.616 0-97.28-0.512-145.408-0.512h16.896S323.584 63.488 315.392 57.856s-9.216-13.824-33.28 5.632c-23.552 19.456-9.728 36.864-9.728 36.864l89.6 87.04c-97.28 0-181.248 0.512-220.16 2.048C15.872 225.792 25.6 352.256 25.6 352.256s1.536 271.36 0 408.576c13.824 137.216 119.296 159.232 119.296 159.232s41.984 1.024 73.216 1.024c3.072 8.704 5.632 51.712 53.76 51.712 47.616 0 53.76-51.712 53.76-51.712s350.72-1.536 379.904-1.536c1.536 14.848 8.704 54.272 56.832 53.76 47.616-1.024 51.2-56.832 51.2-56.832s16.384-1.536 65.024 0c113.664-20.992 120.32-154.112 120.32-154.112s-2.048-273.92-0.512-410.112z m-97.792 434.176c0 21.504-16.896 38.912-37.888 38.912h-691.2c-20.992 0-37.888-17.408-37.888-38.912V328.192c0-21.504 16.896-38.912 37.888-38.912h691.2c20.992 0 37.888 17.408 37.888 38.912v458.24z" fill="#515151" p-id="4201"></path><path d="M409.088 418.816l-203.264 38.912 17.408 76.288 201.216-38.912zM518.656 621.056c-49.664 106.496-94.208 26.112-94.208 26.112l-33.28 21.504s65.536 89.6 128 21.504c73.728 68.096 130.048-22.016 130.048-22.016l-30.208-19.456c0-0.512-52.736 75.776-100.352-27.648zM619.008 495.104l201.728 38.912 16.896-76.288-202.752-38.912z" fill="#515151" p-id="4202"></path></svg>
-                        
-                    </a>
-                </li>
-            
-                <li>
-                    <a 
-                        href='https://github.com/QXy28211'
-                        target="_blank"
-                        title="GitHub"
-                        rel="me"
-                    >
-                        
-                        
-                            <?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg t="1738248299644" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5160" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200"><path d="M512 12.64c-282.752 0-512 229.216-512 512 0 226.208 146.72 418.144 350.144 485.824 25.6 4.736 35.008-11.104 35.008-24.64 0-12.192-0.48-52.544-0.704-95.328-142.464 30.976-172.512-60.416-172.512-60.416-23.296-59.168-56.832-74.912-56.832-74.912-46.464-31.776 3.52-31.136 3.52-31.136 51.392 3.616 78.464 52.768 78.464 52.768 45.664 78.272 119.776 55.648 148.992 42.56 4.576-33.088 17.856-55.68 32.512-68.48-113.728-12.928-233.28-56.864-233.28-253.024 0-55.904 20-101.568 52.768-137.44-5.312-12.896-22.848-64.96 4.96-135.488 0 0 43.008-13.76 140.832 52.48a491.296 491.296 0 0 1 128.16-17.248c43.488 0.192 87.328 5.888 128.256 17.248 97.728-66.24 140.64-52.48 140.64-52.48 27.872 70.528 10.336 122.592 5.024 135.488 32.832 35.84 52.704 81.536 52.704 137.44 0 196.64-119.776 239.936-233.792 252.64 18.368 15.904 34.72 47.04 34.72 94.816 0 68.512-0.608 123.648-0.608 140.512 0 13.632 9.216 29.6 35.168 24.576C877.472 942.624 1024 750.784 1024 524.64c0-282.784-229.248-512-512-512z" p-id="5161"></path></svg>
-                        
-                    </a>
-                </li>
-            
-        </ol><ol class="menu" id="main-menu">
-        
-        
-        
-        <li >
-            <a href='/' >
-                
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <polyline points="5 12 3 12 12 3 21 12 19 12" />
-  <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
-  <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
-</svg>
-
-
-
-                
-                <span>主页</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/archives/' >
-                
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <rect x="3" y="4" width="18" height="4" rx="2" />
-  <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10" />
-  <line x1="10" y1="12" x2="14" y2="12" />
-</svg>
-
-
-
-                
-                <span>档案</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/search/' >
-                
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="10" cy="10" r="7" />
-  <line x1="21" y1="21" x2="15" y2="15" />
-</svg>
-
-
-
-                
-                <span>搜索</span>
-            </a>
-        </li>
-        
-        
-        <li >
-            <a href='/links/' >
-                
-                
-                
-                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M10 14a3.5 3.5 0 0 0 5 0l4 -4a3.5 3.5 0 0 0 -5 -5l-.5 .5" />
-  <path d="M14 10a3.5 3.5 0 0 0 -5 0l-4 4a3.5 3.5 0 0 0 5 5l.5 -.5" />
-</svg>
-
-
-
-                
-                <span>链接</span>
-            </a>
-        </li>
-        
-        <li class="menu-bottom-section">
-            <ol class="menu">
-
-                
-                    <li id="dark-mode-toggle">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="8" cy="12" r="2" />
-  <rect x="2" y="6" width="20" height="12" rx="6" />
-</svg>
-
-
-
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="16" cy="12" r="2" />
-  <rect x="2" y="6" width="20" height="12" rx="6" />
-</svg>
-
-
-
-                        <span>暗色模式</span>
-                    </li>
-                
-            </ol>
-        </li>
-    </ol>
-</aside>
-
-    <aside class="sidebar right-sidebar sticky">
-        
-            
-                
-    <section class="widget archives">
-        <div class="widget-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-hash" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <line x1="5" y1="9" x2="19" y2="9" />
-  <line x1="5" y1="15" x2="19" y2="15" />
-  <line x1="11" y1="4" x2="7" y2="20" />
-  <line x1="17" y1="4" x2="13" y2="20" />
-</svg>
-
-
-
-        </div>
-        <h2 class="widget-title section-title">目录</h2>
-        
-        <div class="widget--toc">
-            <nav id="TableOfContents">
-  <ol>
-    <li><a href="#markdown-标题--屎山趋势">Markdown 标题  </a></li>
-    <li><a href="#markdown-段落格式">Markdown 段落格式</a>
-      <ol>
-        <li><a href="#段落换行">段落换行</a></li>
-        <li><a href="#字体">字体</a></li>
-        <li><a href="#分隔线">分隔线</a></li>
-        <li><a href="#删除线">删除线</a></li>
-        <li><a href="#下划线">下划线</a></li>
-        <li><a href="#脚注">脚注</a></li>
-      </ol>
-    </li>
-    <li><a href="#markdown-列表">Markdown 列表</a>
-      <ol>
-        <li><a href="#无序列表">无序列表</a></li>
-        <li><a href="#有序列表">有序列表</a></li>
-        <li><a href="#列表嵌套">列表嵌套</a></li>
-        <li><a href="#勾选框">勾选框</a></li>
-      </ol>
-    </li>
-    <li><a href="#markdown-区块">Markdown 区块</a>
-      <ol>
-        <li><a href="#区块引用">区块引用</a></li>
-        <li><a href="#区块中使用列表">区块中使用列表</a></li>
-        <li><a href="#区块嵌套">区块嵌套</a></li>
-      </ol>
-    </li>
-    <li><a href="#markdown-代码">Markdown 代码</a>
-      <ol>
-        <li><a href="#代码块">代码块</a></li>
-      </ol>
-    </li>
-    <li><a href="#markdown-表格">Markdown 表格</a></li>
-    <li><a href="#markdown-链接">Markdown 链接</a>
-      <ol>
-        <li><a href="#普通链接">普通链接</a></li>
-        <li><a href="#变量链接">变量链接</a></li>
-      </ol>
-    </li>
-    <li><a href="#markdown-图片">Markdown 图片</a></li>
-    <li><a href="#markdown-自定义html内容">Markdown 自定义HTML内容</a></li>
-    <li><a href="#markdown-其它扩展">Markdown 其它扩展</a></li>
-    <li><a href="#相关链接">相关链接</a></li>
-  </ol>
-</nav>
-        </div>
-    </section>
-
-            
-        
-    </aside>
-
-
-            <main class="main full-width">
-    <article class="has-image main-article">
-    <header class="article-header">
-        <div class="article-image">
-            <a href="/p/markdown-notes/">
-                
-                    <img src="/post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png" loading="lazy" alt="Featured image of post Markdown学习笔记" />
-                
-            </a>
-        </div>
-    
-
-    <div class="article-details">
-    
-    <header class="article-category">
-        
-            <a href="/categories/markdown/" style="background-color: #2a9d8f; color: #fff;">
-                Markdown
-            </a>
-        
-            <a href="/categories/notes/" >
-                Notes
-            </a>
-        
-    </header>
-    
-
-    <div class="article-title-wrapper">
-        <h2 class="article-title">
-            <a href="/p/markdown-notes/">Markdown学习笔记</a>
-        </h2>
-    
-        
-        <h3 class="article-subtitle">
-            呵呵，想不到写什么了，先写点Markdown格式得了
-        </h3>
-        
-    </div>
-
-    
-    
-    
-    
-    <footer class="article-time">
-        
-            <div>
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4" />
-  <circle cx="18" cy="18" r="4" />
-  <path d="M15 3v4" />
-  <path d="M7 3v4" />
-  <path d="M3 11h16" />
-  <path d="M18 16.496v1.504l1 1" />
-</svg>
-                <time class="article-time--published">2025-01-31</time>
-            </div>
-        
-
-        
-    </footer>
-    
-
-    
-</div>
-
-</header>
-
-    <section class="article-content">
-    
-    
-    <h2 id="markdown-标题--屎山趋势">Markdown 标题  <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>
-</h2><p>Markdown 标题有两种格式。</p>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markdown学习笔记 · It&#39;s MyBlog!!!!!</title>
+  <meta name="description" content="呵呵，想不到写什么了，先写点Markdown格式得了">
+  
+  <link rel="stylesheet" href="/journal-rendered.min.9266c55e67bd1c94b9e66403f075002d15494460dd5473a2199a72d07c81a6ce.css">
+  
+</head>
+<body>
+  <main>
+<a class="back" href="/">← 全部文章</a>
+<article>
+  <header>
+    <h1>Markdown学习笔记</h1>
+    <time datetime="2025-01-31">2025 年 1 月 31 日</time>
+  </header>
+  <div class="prose"><h2 id="markdown-标题">Markdown 标题  <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></h2>
+<p>Markdown 标题有两种格式。</p>
 <ol>
 <li>用=和-表示一二级标题，放在文字下面不少于三个</li>
 <li>用#表示1~6号标题，多少个#号就是几级标题</li>
 </ol>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="gh"># 这是1号标题
-</span></span></span><span class="line"><span class="cl"><span class="gh"></span>===========
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="gu">## 这是二级标题
-</span></span></span><span class="line"><span class="cl"><span class="gu"></span>------------
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="gu">### 三级标题
-</span></span></span><span class="line"><span class="cl"><span class="gu"></span>
-</span></span><span class="line"><span class="cl"><span class="gu">#### 四级标题
-</span></span></span><span class="line"><span class="cl"><span class="gu"></span>
-</span></span><span class="line"><span class="cl"><span class="gu">##### 五级标题
-</span></span></span><span class="line"><span class="cl"><span class="gu"></span>
-</span></span><span class="line"><span class="cl"><span class="gu">###### 六级标题
-</span></span></span></code></pre></td></tr></table>
-</div>
-</div><h2 id="markdown-段落格式">Markdown 段落格式
-</h2><h3 id="段落换行">段落换行
-</h3><p>Markdown 段落没有特殊的格式，直接编写文字就好，段落的换行是使用两个以上空格加上回车。</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span># 这是1号标题
+</span></span><span style="display:flex;"><span>===========
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>## 这是二级标题
+</span></span><span style="display:flex;"><span>------------
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>### 三级标题
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>#### 四级标题
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>##### 五级标题
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>###### 六级标题
+</span></span></code></pre></div><h2 id="markdown-段落格式">Markdown 段落格式</h2>
+<h3 id="段落换行">段落换行</h3>
+<p>Markdown 段落没有特殊的格式，直接编写文字就好，段落的换行是使用两个以上空格加上回车。</p>
 <p>当然也可以在段落后面使用一个空行来表示重新开始一个段落。</p>
-<h3 id="字体">字体
-</h3><p><em>斜体</em> 格式为：<code>*斜体*</code> 或者 <code>_斜体_</code></p>
+<h3 id="字体">字体</h3>
+<p><em>斜体</em> 格式为：<code>*斜体*</code> 或者 <code>_斜体_</code></p>
 <p><strong>粗体</strong> 格式为：<code>**粗体**</code> 或者 <code>__粗体__</code></p>
 <p><em><strong>粗斜体</strong></em> 格式为：<code>***粗斜体***</code> 或者 <code>___粗斜体___</code></p>
-<h3 id="分隔线">分隔线
-</h3><p>你可以在一行中用三个以上的星号、减号、底线来建立一个分隔线，行内不能有其他东西。你也可以在星号或是减号中间插入空格。下面每种写法都可以建立分隔线：</p>
+<h3 id="分隔线">分隔线</h3>
+<p>你可以在一行中用三个以上的星号、减号、底线来建立一个分隔线，行内不能有其他东西。你也可以在星号或是减号中间插入空格。下面每种写法都可以建立分隔线：</p>
 <hr>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span><span class="lnt">7
-</span><span class="lnt">8
-</span><span class="lnt">9
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl">***
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">*</span> * *
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="ge">**</span>***
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">-</span> - -
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">----------
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="删除线">删除线
-</h3><p>如果段落上的文字要添加删除线，只需要在文字的两端加上两个波浪线 ~~ 即可，实例如下：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>***
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">*</span> * *
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#1f2328">**</span>***
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">-</span> - -
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>----------
+</span></span></code></pre></div><h3 id="删除线">删除线</h3>
+<p>如果段落上的文字要添加删除线，只需要在文字的两端加上两个波浪线 ~~ 即可，实例如下：</p>
 <p>RUNOOB.COM
 <del>GOOGLE.COM</del>
 <del>BAIDU.COM</del></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl">RUNOOB.COM  
-</span></span><span class="line"><span class="cl"><span class="gd">~~GOOGLE.COM~~</span>
-</span></span><span class="line"><span class="cl"><span class="gd">~~BAIDU.COM~~</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="下划线">下划线
-</h3><p>下划线可以通过 HTML 的 <code>&lt;u&gt;</code> 标签来实现：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>RUNOOB.COM  
+</span></span><span style="display:flex;"><span><span style="color:#82071e;background-color:#ffebe9">~~GOOGLE.COM~~</span>
+</span></span><span style="display:flex;"><span><span style="color:#82071e;background-color:#ffebe9">~~BAIDU.COM~~</span>
+</span></span></code></pre></div><h3 id="下划线">下划线</h3>
+<p>下划线可以通过 HTML 的 <code>&lt;u&gt;</code> 标签来实现：</p>
 <p><code>&lt;u&gt;</code>带下划线文本 <code>&lt;/u&gt;</code></p>
 <p><code>&lt;u&gt;</code>带下划线文本 <code>&lt;/u&gt;</code></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="p">&lt;</span><span class="nt">u</span><span class="p">&gt;</span>带下划线文本<span class="p">&lt;/</span><span class="nt">u</span><span class="p">&gt;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="脚注">脚注
-</h3><p>脚注是对文本的补充说明。</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>&lt;u&gt;带下划线文本&lt;/u&gt;
+</span></span></code></pre></div><h3 id="脚注">脚注</h3>
+<p>脚注是对文本的补充说明。</p>
 <p>Markdown 脚注的格式如下:</p>
 <p>创建脚注格式类似这样 <sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>。</p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl">创建脚注格式类似这样 [^脚注例子]。
-</span></span><span class="line"><span class="cl">[^脚注例子]: 这是一个脚注例子 
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h2 id="markdown-列表">Markdown 列表
-</h2><p>Markdown 支持有序列表和无序列表。</p>
-<h3 id="无序列表">无序列表
-</h3><p>无序列表使用星号(*)、加号(+)或是减号(-)作为列表标记，这些标记后面要添加一个空格，然后再填写内容：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>创建脚注格式类似这样 [^脚注例子]。
+</span></span><span style="display:flex;"><span>[^脚注例子]: 这是一个脚注例子 
+</span></span></code></pre></div><h2 id="markdown-列表">Markdown 列表</h2>
+<p>Markdown 支持有序列表和无序列表。</p>
+<h3 id="无序列表">无序列表</h3>
+<p>无序列表使用星号(*)、加号(+)或是减号(-)作为列表标记，这些标记后面要添加一个空格，然后再填写内容：</p>
 <ul>
 <li>第一项</li>
 <li>第二项</li>
@@ -498,57 +94,30 @@
 <li>第二项</li>
 <li>第三项</li>
 </ul>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">*</span> 第一项
-</span></span><span class="line"><span class="cl"><span class="k">*</span> 第二项
-</span></span><span class="line"><span class="cl"><span class="k">*</span> 第三项
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">+ 第一项
-</span></span><span class="line"><span class="cl">+ 第二项
-</span></span><span class="line"><span class="cl">+ 第三项
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">-</span> 第一项
-</span></span><span class="line"><span class="cl"><span class="k">-</span> 第二项
-</span></span><span class="line"><span class="cl"><span class="k">-</span> 第三项
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="有序列表">有序列表
-</h3><p>有序列表使用数字并加上 . 号来表示，如：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">*</span> 第一项
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">*</span> 第二项
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">*</span> 第三项
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>+ 第一项
+</span></span><span style="display:flex;"><span>+ 第二项
+</span></span><span style="display:flex;"><span>+ 第三项
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">-</span> 第一项
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">-</span> 第二项
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">-</span> 第三项
+</span></span></code></pre></div><h3 id="有序列表">有序列表</h3>
+<p>有序列表使用数字并加上 . 号来表示，如：</p>
 <ol>
 <li>第一项</li>
 <li>第二项</li>
 <li>第三项</li>
 </ol>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">1.</span> 第一项
-</span></span><span class="line"><span class="cl"><span class="k">2.</span> 第二项
-</span></span><span class="line"><span class="cl"><span class="k">3.</span> 第三项
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="列表嵌套">列表嵌套
-</h3><p>列表嵌套只需在子列表中的选项前面添加两个或四个空格即可：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">1.</span> 第一项
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">2.</span> 第二项
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">3.</span> 第三项
+</span></span></code></pre></div><h3 id="列表嵌套">列表嵌套</h3>
+<p>列表嵌套只需在子列表中的选项前面添加两个或四个空格即可：</p>
 <ol>
 <li>第一项：
 <ul>
@@ -567,28 +136,15 @@
 </ol>
 </li>
 </ol>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span><span class="lnt">7
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">1.</span> 第一项：
-</span></span><span class="line"><span class="cl">    <span class="k">-</span> 第一项嵌套的第一个元素
-</span></span><span class="line"><span class="cl">    <span class="k">-</span> 第一项嵌套的第二个元素
-</span></span><span class="line"><span class="cl"><span class="k">2.</span> 第二项：
-</span></span><span class="line"><span class="cl">    <span class="k">1.</span> 第二项嵌套的第一个元素
-</span></span><span class="line"><span class="cl">    <span class="k">2.</span> 第二项嵌套的第二个元素
-</span></span><span class="line"><span class="cl">        <span class="k">1.</span> 第二项嵌套的第二项嵌套的第一个元素
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="勾选框">勾选框
-</h3><p>无序列表后使用[ ]，这些标记中间要添加一个空格或者x，分别表示未勾选和已勾选：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">1.</span> 第一项：
+</span></span><span style="display:flex;"><span>    <span style="color:#cf222e">-</span> 第一项嵌套的第一个元素
+</span></span><span style="display:flex;"><span>    <span style="color:#cf222e">-</span> 第一项嵌套的第二个元素
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">2.</span> 第二项：
+</span></span><span style="display:flex;"><span>    <span style="color:#cf222e">1.</span> 第二项嵌套的第一个元素
+</span></span><span style="display:flex;"><span>    <span style="color:#cf222e">2.</span> 第二项嵌套的第二个元素
+</span></span><span style="display:flex;"><span>        <span style="color:#cf222e">1.</span> 第二项嵌套的第二项嵌套的第一个元素
+</span></span></code></pre></div><h3 id="勾选框">勾选框</h3>
+<p>无序列表后使用[ ]，这些标记中间要添加一个空格或者x，分别表示未勾选和已勾选：</p>
 <ul>
 <li><input disabled="" type="checkbox"> 我是一个勾选框例子</li>
 </ul>
@@ -598,40 +154,22 @@
 <ul>
 <li><input checked="" disabled="" type="checkbox"> 我是一个勾选框例子</li>
 </ul>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">* [ ]</span> 我是一个勾选框例子
-</span></span><span class="line"><span class="cl"><span class="k">1.</span> [ ] 我是一个勾选框例子
-</span></span><span class="line"><span class="cl"><span class="k">* [x]</span> 我是一个勾选框例子
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h2 id="markdown-区块">Markdown 区块
-</h2><h3 id="区块引用">区块引用
-</h3><p>Markdown 区块引用是在段落开头使用 &gt; 符号 ，然后后面紧跟一个空格符号：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">* [ ]</span> 我是一个勾选框例子
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">1.</span> [ ] 我是一个勾选框例子
+</span></span><span style="display:flex;"><span><span style="color:#cf222e">* [x]</span> 我是一个勾选框例子
+</span></span></code></pre></div><h2 id="markdown-区块">Markdown 区块</h2>
+<h3 id="区块引用">区块引用</h3>
+<p>Markdown 区块引用是在段落开头使用 &gt; 符号 ，然后后面紧跟一个空格符号：</p>
 <blockquote>
 <p>这是第一行
 这是第二行
 这是第三行</p>
 </blockquote>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">&gt; </span><span class="ge">这是第一行  
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">这是第二行  
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">这是第三行
-</span></span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="区块中使用列表">区块中使用列表
-</h3><p>区块中使用列表实例如下：</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">这是第一行  
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">这是第二行  
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">这是第三行
+</span></span></span></code></pre></div><h3 id="区块中使用列表">区块中使用列表</h3>
+<p>区块中使用列表实例如下：</p>
 <blockquote>
 <p>区块中使用列表</p>
 <ol>
@@ -644,90 +182,42 @@
 <li>第三项</li>
 </ul>
 </blockquote>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">&gt; </span><span class="ge">区块中使用列表
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">1. 第一项
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">2. 第二项
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">+ 第一项
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">+ 第二项
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">+ 第三项
-</span></span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="区块嵌套">区块嵌套
-</h3><p>另外区块是可以嵌套的，一个 &gt; 符号是最外层，两个 &gt; 符号是第一层嵌套，以此类推：</p>
-<p><img src="/post/post-2025-01-31/qiantaoDemo.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="图片演示"
-	
-	
-><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="k">&gt; </span><span class="ge">最外层  
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">&gt; 第一层嵌套  
-</span></span></span><span class="line"><span class="cl"><span class="ge"></span><span class="k">&gt; </span><span class="ge">&gt; &gt; 第二层嵌套
-</span></span></span></code></pre></td></tr></table>
-</div>
-</div><p>区块还能嵌套别的东西，比如说嵌套代码块</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">区块中使用列表
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">1. 第一项
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">2. 第二项
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">+ 第一项
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">+ 第二项
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">+ 第三项
+</span></span></span></code></pre></div><h3 id="区块嵌套">区块嵌套</h3>
+<p>另外区块是可以嵌套的，一个 &gt; 符号是最外层，两个 &gt; 符号是第一层嵌套，以此类推：</p>
+<p><img src="/post/post-2025-01-31/qiantaoDemo.png" alt="图片演示" loading="lazy">
+<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup></p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">最外层  
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">&gt; 第一层嵌套  
+</span></span></span><span style="display:flex;"><span><span style="color:#1f2328"></span><span style="color:#cf222e">&gt; </span><span style="color:#1f2328">&gt; &gt; 第二层嵌套
+</span></span></span></code></pre></div><p>区块还能嵌套别的东西，比如说嵌套代码块</p>
 <blockquote>
 <p>这是一个示例<strong>这是加粗</strong></p>
 <ol>
 <li>这是有序列表</li>
 </ol>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="c1">// 这是代码块</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">   </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">       </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">printf</span><span class="p">(</span><span class="s">&#34;Hello and welcome!&#34;</span><span class="p">);</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">   </span><span class="p">}</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
-</span></span></span></code></pre></td></tr></table>
-</div>
-</div></blockquote>
-<h2 id="markdown-代码">Markdown 代码
-</h2><p>在Markdown中展示代码块</p>
-<h3 id="代码块">代码块
-</h3><p>在Markdown中代码有很多种展示方法</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#57606a">// 这是代码块</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff"></span><span style="color:#cf222e">public</span><span style="color:#fff"> </span><span style="color:#cf222e">class</span> <span style="color:#1f2328">Main</span><span style="color:#fff"> </span><span style="color:#1f2328">{</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">   </span><span style="color:#cf222e">public</span><span style="color:#fff"> </span><span style="color:#cf222e">static</span><span style="color:#fff"> </span><span style="color:#cf222e">void</span><span style="color:#fff"> </span><span style="color:#6639ba">main</span><span style="color:#1f2328">(</span>String<span style="color:#0550ae">[]</span><span style="color:#fff"> </span>args<span style="color:#1f2328">)</span><span style="color:#fff"> </span><span style="color:#1f2328">{</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">       </span>System<span style="color:#1f2328">.</span><span style="color:#1f2328">out</span><span style="color:#1f2328">.</span><span style="color:#1f2328">printf</span><span style="color:#1f2328">(</span><span style="color:#0a3069">&#34;Hello and welcome!&#34;</span><span style="color:#1f2328">);</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">   </span><span style="color:#1f2328">}</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff"></span><span style="color:#1f2328">}</span><span style="color:#fff">
+</span></span></span></code></pre></div></blockquote>
+<h2 id="markdown-代码">Markdown 代码</h2>
+<p>在Markdown中展示代码块</p>
+<h3 id="代码块">代码块</h3>
+<p>在Markdown中代码有很多种展示方法</p>
 <ol>
 <li>展示一小段代码，比如这一行代码在一行文章中可以用`（tab上面那个键）包起来</li>
 </ol>
 <p><code>this is an example</code></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl"><span class="sb">`this is an example`</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><ol start="2">
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#0a3069">`this is an example`</span>
+</span></span></code></pre></div><ol start="2">
 <li>展示一大段代码，有2种方式：
 <ol>
 <li>第一种是每段代码前面输入4个空格或者tab缩进</li>
@@ -735,125 +225,64 @@
 </ol>
 </li>
 </ol>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span><span class="lnt">7
-</span><span class="lnt">8
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="c1">// 这是用```包围起来的（推荐这种）</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="c1">// ```java</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Main</span><span class="w"> </span><span class="p">{</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">printf</span><span class="p">(</span><span class="s">&#34;Hello and welcome!&#34;</span><span class="p">);</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
-</span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="c1">// ```</span><span class="w">
-</span></span></span></code></pre></td></tr></table>
-</div>
-</div><pre><code>// 这是用空格的，我个人不喜欢用这种，没有对应语言高亮，不好写也不好看
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#57606a">// 这是用```包围起来的（推荐这种）</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff"></span><span style="color:#57606a">// ```java</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff"></span><span style="color:#cf222e">public</span><span style="color:#fff"> </span><span style="color:#cf222e">class</span> <span style="color:#1f2328">Main</span><span style="color:#fff"> </span><span style="color:#1f2328">{</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">    </span><span style="color:#cf222e">public</span><span style="color:#fff"> </span><span style="color:#cf222e">static</span><span style="color:#fff"> </span><span style="color:#cf222e">void</span><span style="color:#fff"> </span><span style="color:#6639ba">main</span><span style="color:#1f2328">(</span>String<span style="color:#0550ae">[]</span><span style="color:#fff"> </span>args<span style="color:#1f2328">)</span><span style="color:#fff"> </span><span style="color:#1f2328">{</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">        </span>System<span style="color:#1f2328">.</span><span style="color:#1f2328">out</span><span style="color:#1f2328">.</span><span style="color:#1f2328">printf</span><span style="color:#1f2328">(</span><span style="color:#0a3069">&#34;Hello and welcome!&#34;</span><span style="color:#1f2328">);</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff">    </span><span style="color:#1f2328">}</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff"></span><span style="color:#1f2328">}</span><span style="color:#fff">
+</span></span></span><span style="display:flex;"><span><span style="color:#fff"></span><span style="color:#57606a">// ```</span><span style="color:#fff">
+</span></span></span></code></pre></div><pre><code>// 这是用空格的，我个人不喜欢用这种，没有对应语言高亮，不好写也不好看
 public class Main {
     public static void main(String[] args) {
         System.out.printf(&quot;Hello and welcome!&quot;);
     }
 }
 </code></pre>
-<h2 id="markdown-表格">Markdown 表格
-</h2><p>施工中&hellip;</p>
-<h2 id="markdown-链接">Markdown 链接
-</h2><h3 id="普通链接">普通链接
-</h3><p>正常插入一个链接,如 <code>[链接名字](网址)</code>或者 <code>[链接名字]&lt;网址&gt;</code></p>
+<h2 id="markdown-表格">Markdown 表格</h2>
+<p>施工中&hellip;</p>
+<h2 id="markdown-链接">Markdown 链接</h2>
+<h3 id="普通链接">普通链接</h3>
+<p>正常插入一个链接,如 <code>[链接名字](网址)</code>或者 <code>[链接名字]&lt;网址&gt;</code></p>
 <p>示例：</p>
 <ol>
-<li>这是我的博客<a class="link" href="https://qxy28211.github.io/"  target="_blank" rel="noopener"
-    >链接</a></li>
-<li>这是我的博客[链接] <a class="link" href="https://qxy28211.github.io/"  target="_blank" rel="noopener"
-    >https://qxy28211.github.io/</a></li>
-<li>直接使用链接 <a class="link" href="https://qxy28211.github.io/"  target="_blank" rel="noopener"
-    >https://qxy28211.github.io/</a></li>
+<li>这是我的博客<a href="https://qxy28211.github.io/">链接</a></li>
+<li>这是我的博客[链接] <a href="https://qxy28211.github.io/">https://qxy28211.github.io/</a></li>
+<li>直接使用链接 <a href="https://qxy28211.github.io/">https://qxy28211.github.io/</a></li>
 </ol>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl">这是我的博客[<span class="nt">链接</span>](<span class="na">https://qxy28211.github.io/</span>)
-</span></span><span class="line"><span class="cl">这是我的博客[链接]<span class="p">&lt;</span><span class="nt">https:</span><span class="err">//</span><span class="na">qxy28211</span><span class="err">.</span><span class="na">github</span><span class="err">.</span><span class="na">io</span><span class="p">/&gt;</span>
-</span></span><span class="line"><span class="cl">直接使用链接 <span class="p">&lt;</span><span class="nt">https:</span><span class="err">//</span><span class="na">qxy28211</span><span class="err">.</span><span class="na">github</span><span class="err">.</span><span class="na">io</span><span class="p">/&gt;</span>
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h3 id="变量链接">变量链接
-</h3><p>我们可以通过变量来设置一个链接，链接不需要在两边加()或者&lt;&gt;</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>这是我的博客[<span style="color:#0550ae">链接</span>](<span style="color:#1f2328">https://qxy28211.github.io/</span>)
+</span></span><span style="display:flex;"><span>这是我的博客[链接]&lt;https://qxy28211.github.io/&gt;
+</span></span><span style="display:flex;"><span>直接使用链接 &lt;https://qxy28211.github.io/&gt;
+</span></span></code></pre></div><h3 id="变量链接">变量链接</h3>
+<p>我们可以通过变量来设置一个链接，链接不需要在两边加()或者&lt;&gt;</p>
 <p>示例：
-这是我的博客<a class="link" href="https://qxy28211.github.io/"  target="_blank" rel="noopener"
-    >链接</a></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl">这是我的博客[链接][MyBlog]  
-</span></span><span class="line"><span class="cl">[MyBlog]: https://qxy28211.github.io/
-</span></span></code></pre></td></tr></table>
-</div>
-</div><p><code>[链接][MyBlog]</code>这里为链接设置变量为MyBlog</p>
+这是我的博客<a href="https://qxy28211.github.io/">链接</a></p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>这是我的博客[链接][MyBlog]  
+</span></span><span style="display:flex;"><span>[MyBlog]: https://qxy28211.github.io/
+</span></span></code></pre></div><p><code>[链接][MyBlog]</code>这里为链接设置变量为MyBlog</p>
 <p>为Myblog赋值<code>[MyBlog]: https://qxy28211.github.io/</code></p>
-<h2 id="markdown-图片">Markdown 图片
-</h2><p>图片格式： <code>![alt属性文本](图片地址 &quot;标题&quot;)</code></p>
+<h2 id="markdown-图片">Markdown 图片</h2>
+<p>图片格式： <code>![alt属性文本](图片地址 &quot;标题&quot;)</code></p>
 <p>alt属性文本和&quot;标题&quot;都是可填可不填，alt属性文本是图片未正常显示时显示的属性文本，&ldquo;标题&rdquo; 是当用户将鼠标悬停在图片上时显示的提示文本（tooltip）。这个标题是可选的，如果不填写，图片将只显示alt属性文本。</p>
 <p>示例：
-<img src="/post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png"
-	
-	
-	
-	loading="lazy"
-	
-		alt="示例图片"
-	
-	
-></p>
-<p><img src="/%e5%9b%be%e7%89%87%e5%9c%b0%e5%9d%80"
-	
-	
-	
-	loading="lazy"
-	
-		alt="alt属性文本"
-	
-	
-></p>
-<div class="highlight"><div class="chroma">
-<table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-markdown" data-lang="markdown"><span class="line"><span class="cl">![<span class="nt">示例图片</span>](<span class="na">post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png &#34;markdown&#34;</span>)
-</span></span><span class="line"><span class="cl">![<span class="nt">示例</span>](<span class="na">图片地址 &#34;标题&#34;</span>)
-</span></span></code></pre></td></tr></table>
-</div>
-</div><h2 id="markdown-自定义html内容">Markdown 自定义HTML内容
-</h2><p>施工中&hellip;</p>
-<h2 id="markdown-其它扩展">Markdown 其它扩展
-</h2><p>施工中&hellip;</p>
-<h2 id="相关链接">相关链接
-</h2><ol>
+<img src="/post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png" alt="示例图片" loading="lazy" title="markdown">
+</p>
+<p><img src="%e5%9b%be%e7%89%87%e5%9c%b0%e5%9d%80" alt="alt属性文本" loading="lazy" title="标题">
+</p>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>![<span style="color:#0550ae">示例图片</span>](<span style="color:#1f2328">post/post-2025-01-31/11eb06c6dfd5330d8da148b71b74c4f8.png &#34;markdown&#34;</span>)
+</span></span><span style="display:flex;"><span>![<span style="color:#0550ae">示例</span>](<span style="color:#1f2328">图片地址 &#34;标题&#34;</span>)
+</span></span></code></pre></div><h2 id="markdown-自定义html内容">Markdown 自定义HTML内容</h2>
+<p>施工中&hellip;</p>
+<h2 id="markdown-其它扩展">Markdown 其它扩展</h2>
+<p>施工中&hellip;</p>
+<h2 id="相关链接">相关链接</h2>
+<ol>
 <li>
-<p><em><strong><a class="link" href="https://www.runoob.com/markdown/md-tutorial.html"  target="_blank" rel="noopener"
-    >菜鸟教程</a></strong></em></p>
+<p><em><strong><a href="https://www.runoob.com/markdown/md-tutorial.html">菜鸟教程</a></strong></em></p>
 </li>
 <li>
-<p><em><strong><a class="link" href="https://www.bilibili.com/video/BV1eJ4m157kC?spm_id_from=333.788.player.switch&amp;vd_source=493b767df226a1d3d7588bf8f445ea9b&amp;p=10"  target="_blank" rel="noopener"
-    >B站相关视频教程</a></strong></em></p>
+<p><em><strong><a href="https://www.bilibili.com/video/BV1eJ4m157kC?spm_id_from=333.788.player.switch&amp;vd_source=493b767df226a1d3d7588bf8f445ea9b&amp;p=10">B站相关视频教程</a></strong></em></p>
 </li>
 </ol>
 <div class="footnotes" role="doc-endnotes">
@@ -870,213 +299,9 @@ public class Main {
 </li>
 </ol>
 </div>
-
-</section>
-
-
-    <footer class="article-footer">
-    
-
-    
-    <section class="article-copyright">
-        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <path d="M14.5 9a3.5 4 0 1 0 0 6" />
-</svg>
-
-
-
-        <span>根据CC BY-NC-SA 4.0协议授权</span>
-    </section>
-    <section class="article-lastmod">
-        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="none" d="M0 0h24v24H0z"/>
-  <circle cx="12" cy="12" r="9" />
-  <polyline points="12 7 12 12 15 15" />
-</svg>
-
-
-
-        <span>
-            最后更新于 2025-02-04 18:16 UTC
-        </span>
-    </section></footer>
-
-
-    
+</div>
 </article>
-
-    
-
-    
-
-     
-    
-        
-    <script
-    src="https://giscus.app/client.js"
-    data-repo="QXy28211/QXy28211.github.io"
-    data-repo-id="R_kgDONx51ZA"
-    data-category="Announcements"
-    data-category-id="DIC_kwDONx51ZM4CmjUE"
-    data-mapping="pathname"
-    data-strict="0"
-    data-reactions-enabled="1"
-    data-emit-metadata="0"
-    data-input-position="top"
-    data-theme="light"
-    data-lang="en"
-    data-loading=""
-    crossorigin="anonymous"
-    async
-></script>
-<script>
-    function setGiscusTheme(theme) {
-        let giscus = document.querySelector("iframe.giscus-frame");
-        if (giscus) {
-            giscus.contentWindow.postMessage(
-                {
-                    giscus: {
-                        setConfig: {
-                            theme: theme,
-                        },
-                    },
-                },
-                "https://giscus.app"
-            );
-        }
-    }
-
-    (function () {
-        addEventListener("message", (e) => {
-            if (event.origin !== "https://giscus.app") return;
-            handler();
-        });
-        window.addEventListener("onColorSchemeChange", handler);
-
-        function handler() {
-            if (document.documentElement.dataset.scheme === "light") {
-                setGiscusTheme('light');
-            } else {
-                setGiscusTheme('dark');
-            }
-        }
-    })();
-</script>
-
-    
-
-    <footer class="site-footer">
-    <section class="copyright">
-        &copy; 
-        
-        2025 Qxy28211
-    </section>
-    
-    <section class="powerby">
-        使用 <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> 构建 <br />
-        主题 <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.30.0">Stack</a></b> 由 <a href="https://jimmycai.com" target="_blank" rel="noopener">Jimmy</a> 设计
-    </section>
-</footer>
-
-
-    
-<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-
-    
-    <div class="pswp__bg"></div>
-
-    
-    <div class="pswp__scroll-wrap">
-
-        
-        <div class="pswp__container">
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-            <div class="pswp__item"></div>
-        </div>
-
-        
-        <div class="pswp__ui pswp__ui--hidden">
-
-            <div class="pswp__top-bar">
-
-                
-
-                <div class="pswp__counter"></div>
-
-                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
-
-                <button class="pswp__button pswp__button--share" title="Share"></button>
-
-                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
-
-                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
-
-                
-                
-                <div class="pswp__preloader">
-                    <div class="pswp__preloader__icn">
-                        <div class="pswp__preloader__cut">
-                            <div class="pswp__preloader__donut"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                <div class="pswp__share-tooltip"></div>
-            </div>
-
-            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
-            </button>
-
-            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
-            </button>
-
-            <div class="pswp__caption">
-                <div class="pswp__caption__center"></div>
-            </div>
-
-        </div>
-
-    </div>
-
-</div><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"integrity="sha256-ePwmChbbvXbsO02lbM3HoHbSHTHFAeChekF1xKJdleo="crossorigin="anonymous"
-                defer
-                >
-            </script><script 
-                src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"integrity="sha256-UKkzOn/w1mBxRmLLGrSeyB4e1xbrp4xylgAWb3M42pU="crossorigin="anonymous"
-                defer
-                >
-            </script><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.min.css"crossorigin="anonymous"
-            ><link 
-                rel="stylesheet" 
-                href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.css"crossorigin="anonymous"
-            >
-
-            </main>
-        </div>
-        <script 
-                src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
-                
-                >
-            </script><script type="text/javascript" src="/ts/main.1e9a3bafd846ced4c345d084b355fb8c7bae75701c338f8a1f8a82c780137826.js" defer></script>
-<script>
-    (function () {
-        const customFont = document.createElement('link');
-        customFont.href = "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap";
-
-        customFont.type = "text/css";
-        customFont.rel = "stylesheet";
-
-        document.head.appendChild(customFont);
-    }());
-</script>
-
-    </body>
+</main>
+  <footer>© 2026 Qxy28211</footer>
+</body>
 </html>
